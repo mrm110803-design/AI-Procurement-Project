@@ -1,0 +1,6 @@
+supplier_id,supplier_name,country,match_score,tco_per_unit,on_time_delivery_pct,defect_rate_pct,avg_lead_time,risk_probability,composite_score,reason
+SUP-024,Meridian Materials Ltd,Canada,93.53,13.995429097286241,0.9857142857142858,0.009058767064442384,8.585714285714285,0.06818531,74.47,99% on-time; 0.9% defects; low near-term risk
+SUP-062,Crest Fabrication Ltd,Taiwan,80.26,14.394051461524285,0.9895833333333334,0.010165991608979926,17.6875,0.19993563,55.33,99% on-time; 1.0% defects; low near-term risk
+SUP-013,Summit Components GmbH,Taiwan,79.28,13.622360693604527,0.9791666666666666,0.02094320368847138,15.979166666666666,0.078787856,55.39,98% on-time; 2.1% defects; low near-term risk
+SUP-019,Crest Supply SA,Brazil,78.85,12.609434790879403,0.98,0.01540804276746798,22.68,0.15483783,55.14,98% on-time; 1.5% defects; 5% below category cost; low near-term risk
+SUP-057,Cardinal Chemical Ltd,Mexico,77.98,12.059761445565199,1.0,0.02313078310268446,17.135922330097088,0.05848881,60.38,100% on-time; 2.3% defects; 9% below category cost; low near-term risk
